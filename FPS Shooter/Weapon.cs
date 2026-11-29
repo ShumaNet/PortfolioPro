@@ -1,49 +1,71 @@
 using UnityEngine;
 
-public class Weapon : MonoBehaviour
+namespace FpsShooter.Combat
 {
-    public float FireRate = 2.5f;
-    public float damage = 23;
-    public float range = 100;
-    public GameObject muzzleFlash;
-    public AudioClip shotFX;
-    public AudioSource _audioSource;
-    public Transform bulletSpawn;
-    private float nextFire = 0;
-    public GameObject hitEfect;
-    public Camera _cam;
-   
-
-    private void Start()
+    /// <summary>
+    /// Оружие: стрельба рейкастом с темпом, эффектами и уроном.
+    /// Эффект попадания создаётся только при реальном попадании.
+    /// </summary>
+    public sealed class Weapon : MonoBehaviour
     {
-        
-    }
+        [Header("Stats")]
+        [SerializeField] private float shotsPerSecond = 2.5f;
+        [SerializeField] private float damage = 23f;
+        [SerializeField] private float range = 100f;
 
-    private void Update()
-    {
-        if (Input.GetButton("Fire1") && Time.time > nextFire) 
+        [Header("References")]
+        [SerializeField] private Camera aimCamera;
+        [SerializeField] private Transform bulletSpawn;
+        [SerializeField] private GameObject muzzleFlashPrefab;
+        [SerializeField] private GameObject hitEffectPrefab;
+        [SerializeField] private AudioSource audioSource;
+        [SerializeField] private AudioClip shotClip;
+
+        [Header("FX")]
+        [SerializeField] private float hitEffectLifetime = 10f;
+
+        private float _nextShotTime;
+
+        private void Update()
         {
-            nextFire = Time.time + 1f / FireRate;
-            Shoot();
-        }
-    }
-
-    void Shoot()
-    {
-        _audioSource.PlayOneShot(shotFX);
-        Instantiate(muzzleFlash, bulletSpawn.position, bulletSpawn.rotation);
-        RaycastHit hit;
-
-        
-
-        if(Physics.Raycast(_cam.transform.position,_cam.transform.forward, out hit, range))
-        {
-            Debug.Log("Oh shit, and we go again ");
+            if (Input.GetButton("Fire1") && Time.time >= _nextShotTime)
+            {
+                _nextShotTime = Time.time + 1f / Mathf.Max(0.01f, shotsPerSecond);
+                Shoot();
+            }
         }
 
+        private void Shoot()
+        {
+            PlayShotFeedback();
 
-        GameObject impact = Instantiate(hitEfect, hit.point, Quaternion.LookRotation(hit.normal));
-        Destroy(impact, 10f);
+            if (Physics.Raycast(aimCamera.transform.position, aimCamera.transform.forward,
+                                out var hit, range))
+            {
+                SpawnHitEffect(hit);
+
+                // Урон применяем только если цель его поддерживает.
+                var target = hit.collider.GetComponentInParent<IDamageable>();
+                target?.TakeDamage(damage);
+            }
+        }
+
+        private void PlayShotFeedback()
+        {
+            if (audioSource != null && shotClip != null)
+                audioSource.PlayOneShot(shotClip);
+
+            if (muzzleFlashPrefab != null && bulletSpawn != null)
+                Instantiate(muzzleFlashPrefab, bulletSpawn.position, bulletSpawn.rotation);
+        }
+
+        private void SpawnHitEffect(RaycastHit hit)
+        {
+            if (hitEffectPrefab == null) return;
+
+            var impact = Instantiate(hitEffectPrefab, hit.point,
+                                     Quaternion.LookRotation(hit.normal));
+            Destroy(impact, hitEffectLifetime);
+        }
     }
-
 }
