@@ -1,162 +1,140 @@
 using UnityEngine;
 
-public class GhostScript : MonoBehaviour
+namespace GhostRun
 {
-    [Header("Movement")]
-    [SerializeField] private float moveSpeed = 4f;
-
-    [Header("Visuals")]
-    [SerializeField] private SkinnedMeshRenderer[] meshRenderers;
-
-    private Animator anim;
-    private BoxCollider boxCollider;
-    private Rigidbody rb;
-    private bool isDead = false;
-    private float dissolveValue = 1f;
-    private Vector3 respawnPoint = Vector3.zero;
-
-    // Cash
-    int cash = 0;
-    public int Cash => cash;
-
-    void Start()
+    /// <summary>
+    /// Игрок-призрак: движение, смерть в лаве, растворение и респавн.
+    /// </summary>
+    [RequireComponent(typeof(Animator))]
+    public sealed class GhostScript : MonoBehaviour
     {
-        anim = GetComponent<Animator>();
-        boxCollider = GetComponent<BoxCollider>();
-        rb = GetComponent<Rigidbody>();
+        private static readonly int MoveHash = Animator.StringToHash("Base Layer.move");
+        private static readonly int IdleHash = Animator.StringToHash("Base Layer.idle");
+        private static readonly int DissolveHash = Animator.StringToHash("Base Layer.dissolve");
+        private static readonly int DissolveParam = Shader.PropertyToID("_Dissolve");
 
-        if (rb == null)
+        [Header("Movement")]
+        [SerializeField] private float moveSpeed = 4f;
+
+        [Header("Visuals")]
+        [SerializeField] private SkinnedMeshRenderer[] meshRenderers;
+        [SerializeField] private float dissolveDuration = 0.5f;
+
+        private Animator _anim;
+        private BoxCollider _boxCollider;
+        private Rigidbody _rb;
+        private bool _isDead;
+        private float _dissolveValue = 1f;
+        private Vector3 _respawnPoint;
+
+        private int _cash;
+        public int Cash => _cash;
+
+        private void Awake()
         {
-            rb = gameObject.AddComponent<Rigidbody>();
-            rb.useGravity = true;
-            rb.constraints = RigidbodyConstraints.FreezeRotation;
-        }
+            _anim = GetComponent<Animator>();
+            _boxCollider = GetComponent<BoxCollider>();
+            _rb = GetComponent<Rigidbody>();
 
-        respawnPoint = transform.position;
-    }
-
-    void Update()
-    {
-        if (isDead)
-        {
-            HandleRespawn();
-            return;
-        }
-
-        Move();
-    }
-
-    void Move()
-    {
-        float horizontal = Input.GetAxis("Horizontal");
-        float vertical = Input.GetAxis("Vertical");
-
-        Vector3 input = new Vector3(horizontal, 0, vertical);
-
-        if (input.magnitude > 0.1f)
-        {
-            // ������������ � �������
-            transform.rotation = Quaternion.LookRotation(input);
-            Vector3 move = transform.forward * moveSpeed * Time.deltaTime;
-
-            // ���������� Rigidbody ��� ��������
-            rb.MovePosition(transform.position + move);
-
-            // �������� ������
-            anim.CrossFade("Base Layer.move", 0.1f);
-        }
-        else
-        {
-            // �������� �������
-            anim.CrossFade("Base Layer.idle", 0.1f);
-        }
-    }
-
-    void HandleRespawn()
-    {
-        if (Input.GetKeyDown(KeyCode.Space))
-        {
-            Respawn();
-        }
-    }
-
-    public void TakeLavaDamage()
-    {
-        if (isDead) return;
-
-        Die();
-    }
-
-    void Die()
-    {
-        isDead = true;
-        anim.CrossFade("Base Layer.dissolve", 0.1f);
-
-        // ������ �����������
-        dissolveValue = 0f;
-        UpdateDissolveShader();
-
-        // ��������� ��������� � ������
-        if (boxCollider) boxCollider.enabled = false;
-        if (rb) rb.isKinematic = true;
-    }
-
-    void Respawn()
-    {
-        isDead = false;
-
-        // �������� ��������� � ������
-        if (boxCollider) boxCollider.enabled = true;
-        if (rb)
-        {
-            rb.isKinematic = false;
-            rb.linearVelocity = Vector3.zero;
-        }
-
-        // ������������� � ����� ��������
-        transform.position = respawnPoint;
-
-        // ���������� �����������
-        dissolveValue = 1f;
-        UpdateDissolveShader();
-
-        // �������� �������
-        anim.CrossFade("Base Layer.idle", 0.1f);
-    }
-
-    void UpdateDissolveShader()
-    {
-        if (meshRenderers == null) return;
-
-        foreach (var renderer in meshRenderers)
-        {
-            if (renderer != null && renderer.material != null)
+            if (_rb == null)
             {
-                renderer.material.SetFloat("_Dissolve", dissolveValue);
+                _rb = gameObject.AddComponent<Rigidbody>();
+                _rb.useGravity = true;
+                _rb.constraints = RigidbodyConstraints.FreezeRotation;
+            }
+
+            _respawnPoint = transform.position;
+        }
+
+        private void Update()
+        {
+            if (_isDead)
+            {
+                if (Input.GetKeyDown(KeyCode.Space))
+                    Respawn();
+                return;
+            }
+
+            Move();
+        }
+
+        private void Move()
+        {
+            var input = new Vector3(Input.GetAxis("Horizontal"), 0f, Input.GetAxis("Vertical"));
+
+            if (input.sqrMagnitude > 0.01f)
+            {
+                transform.rotation = Quaternion.LookRotation(input);
+                var move = transform.forward * (moveSpeed * Time.deltaTime);
+                _rb.MovePosition(transform.position + move);
+                _anim.CrossFade(MoveHash, 0.1f);
+            }
+            else
+            {
+                _anim.CrossFade(IdleHash, 0.1f);
             }
         }
-    }
 
-    // ������������ � ����� ����� BoxCollider
-    void OnCollisionEnter(Collision collision)
-    {
-        if (collision.gameObject.CompareTag("Lava"))
+        public void TakeLavaDamage()
         {
-            TakeLavaDamage();
+            if (_isDead) return;
+            Die();
         }
-    }
 
-    void OnTriggerEnter(Collider other)
-    {
-        if (other.CompareTag("Lava"))
+        private void Die()
         {
-            TakeLavaDamage();
-        }
-    }
+            _isDead = true;
+            _anim.CrossFade(DissolveHash, 0.1f);
 
-    public void AddCash(int amount = 10)
-    {
-        cash += amount;
-        Debug.Log($"��������� �����: {amount}. �����: {cash}");
+            // Растворение делает шейдер; анимация — только поза/эффект.
+            _dissolveValue = 0f;
+            UpdateDissolveShader();
+
+            if (_boxCollider != null) _boxCollider.enabled = false;
+            if (_rb != null) _rb.isKinematic = true;
+        }
+
+        private void Respawn()
+        {
+            _isDead = false;
+
+            if (_boxCollider != null) _boxCollider.enabled = true;
+            if (_rb != null)
+            {
+                _rb.isKinematic = false;
+                _rb.linearVelocity = Vector3.zero; // Unity 6+; для 2022 LTS — _rb.velocity
+            }
+
+            transform.position = _respawnPoint;
+
+            _dissolveValue = 1f;
+            UpdateDissolveShader();
+
+            _anim.CrossFade(IdleHash, 0.1f);
+        }
+
+        private void UpdateDissolveShader()
+        {
+            if (meshRenderers == null) return;
+
+            foreach (var renderer in meshRenderers)
+            {
+                if (renderer == null) continue;
+                // material (не sharedMaterial) создаёт инстанс — ок для одного игрока.
+                renderer.material.SetFloat(DissolveParam, _dissolveValue);
+            }
+        }
+
+        private void OnTriggerEnter(Collider other)
+        {
+            // Лава помечена тегом "Lava" на своём коллайдере.
+            if (other.CompareTag("Lava"))
+                TakeLavaDamage();
+        }
+
+        public void AddCash(int amount = 10)
+        {
+            _cash += amount;
+        }
     }
 }
