@@ -1,18 +1,18 @@
 using UnityEngine;
-       
-public class LavaScript : MonoBehaviour
-{
 
-    
-    void OnTriggerEnter(Collider other)
+namespace GhostRun
+{
+    /// <summary>
+    /// Лава убивает игрока при входе в триггер.
+    /// </summary>
+    public sealed class LavaScript : MonoBehaviour
     {
-        GhostScript ghostScript = other.GetComponent<GhostScript>();
-        if (other.CompareTag("Lava"))
+        private void OnTriggerEnter(Collider other)
         {
-            ghostScript.TakeLavaDamage();
+            if (!other.CompareTag("Player")) return;
+
+            var ghost = other.GetComponentInParent<GhostScript>();
+            ghost?.TakeLavaDamage();
         }
     }
-
 }
-
-
