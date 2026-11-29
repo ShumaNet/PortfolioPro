@@ -1,85 +1,113 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 
-[RequireComponent(typeof(CharacterController))]
-
-public class PlayerMovement : MonoBehaviour
+namespace FpsShooter.Player
 {
-    public float walkingSpeed = 7.5f;
-    public float runningSpeed;
-    public float jumpSpeed = 8.0f;
-    public float gravity = 20.0f;
-    public Camera playerCamera;
-    public float lookSpeed = 2.0f;
-    public float lookXLimit = 45.0f;
-    public float MaxSpeed = 20f;
-    public float aciliration = 2.5f;
-
-    CharacterController characterController;
-    Vector3 moveDirection = Vector3.zero;
-    float rotationX = 0;
-
-    [HideInInspector]
-    public bool canMove = true;
-
-    void Start()
+    /// <summary>
+    /// Движение игрока от первого лица на CharacterController.
+    /// Горизонтальная и вертикальная составляющие разделены, чтобы гравитация
+    /// и прыжок не конфликтовали. Скорость обзора и разгона зависит от deltaTime.
+    /// </summary>
+    [RequireComponent(typeof(CharacterController))]
+    public sealed class PlayerMovement : MonoBehaviour
     {
-        characterController = GetComponent<CharacterController>();
+        [Header("Movement")]
+        [SerializeField] private float walkingSpeed = 7.5f;
+        [SerializeField] private float runningSpeed = 12f;
+        [SerializeField] private float acceleration = 10f;   // было aciliration, росло вечно
+        [SerializeField] private float jumpSpeed = 8f;
+        [SerializeField] private float gravity = 20f;
 
-        // Lock cursor
-        Cursor.lockState = CursorLockMode.Locked;
-        Cursor.visible = false;
-    }
+        [Header("Look")]
+        [SerializeField] private Camera playerCamera;
+        [SerializeField] private float lookSpeed = 2f;
+        [SerializeField] private float lookXLimit = 45f;
 
-    void Update()
-    {
-        // We are grounded, so recalculate move direction based on axes
-        Vector3 forward = transform.TransformDirection(Vector3.forward);
-        Vector3 right = transform.TransformDirection(Vector3.right);
-        // Press Left Shift to run
-        bool isRunning = Input.GetKey(KeyCode.LeftShift);
-        float curSpeedX = canMove ? (isRunning ? runningSpeed : walkingSpeed) * Input.GetAxis("Vertical") : 0;
-        float curSpeedY = canMove ? (isRunning ? runningSpeed : walkingSpeed) * Input.GetAxis("Horizontal") : 0;
-        float movementDirectionY = moveDirection.y;
-        
-        runningSpeed = runningSpeed + aciliration * Time.deltaTime;
+        private CharacterController _controller;
+        private Vector3 _moveDirection;
+        private float _rotationX;
+        private float _verticalVelocity;
 
-        if (runningSpeed > MaxSpeed) 
+        /// <summary>Внешний флаг: можно ли управлять игроком (пауза, меню, катсцена).</summary>
+        public bool CanMove { get; set; } = true;
+
+        private void Awake()
         {
-           runningSpeed = MaxSpeed;
-        }
-            
-
-        moveDirection = (forward * curSpeedX) + (right * curSpeedY);
-
-        if (Input.GetButton("Jump") && canMove && characterController.isGrounded)
-        {
-            moveDirection.y = jumpSpeed;
-        }
-        else
-        {
-            moveDirection.y = movementDirectionY;
+            _controller = GetComponent<CharacterController>();
         }
 
-        // Apply gravity. Gravity is multiplied by deltaTime twice (once here, and once below
-        // when the moveDirection is multiplied by deltaTime). This is because gravity should be applied
-        // as an acceleration (ms^-2)
-        if (!characterController.isGrounded)
+        private void Start()
         {
-            moveDirection.y -= gravity * Time.deltaTime;
+            SetCursorLocked(true);
         }
 
-        // Move the controller
-        characterController.Move(moveDirection * Time.deltaTime);
-
-        // Player and Camera rotation
-        if (canMove)
+        private void OnDisable()
         {
-            rotationX += -Input.GetAxis("Mouse Y") * lookSpeed;
-            rotationX = Mathf.Clamp(rotationX, -lookXLimit, lookXLimit);
-            playerCamera.transform.localRotation = Quaternion.Euler(rotationX, 0, 0);
-            transform.rotation *= Quaternion.Euler(0, Input.GetAxis("Mouse X") * lookSpeed, 0);
+            // При выходе из игры/сцены возвращаем курсор, иначе он «залипнет» скрытым.
+            SetCursorLocked(false);
+        }
+
+        private void Update()
+        {
+            if (!CanMove)
+            {
+                // Всё равно применяем гравитацию, чтобы персонаж не завис в воздухе.
+                ApplyGravityOnly();
+                return;
+            }
+
+            HandleMovement();
+            HandleLook();
+        }
+
+        private void HandleMovement()
+        {
+            var input = new Vector2(Input.GetAxis("Horizontal"), Input.GetAxis("Vertical"));
+            var isRunning = Input.GetKey(KeyCode.LeftShift);
+            var targetSpeed = isRunning ? runningSpeed : walkingSpeed;
+
+            // Разгон к целевой скорости, а не бесконечный рост.
+            var horizontal = transform.right * input.x + transform.forward * input.y;
+            var desired = horizontal.normalized * targetSpeed * Mathf.Clamp01(input.magnitude);
+            _moveDirection = Vector3.MoveTowards(_moveDirection, desired, acceleration * Time.deltaTime);
+
+            // Вертикаль считаем отдельно.
+            if (_controller.isGrounded)
+            {
+                _verticalVelocity = -1f; // прижимаем к земле, чтобы isGrounded был стабильным
+                if (Input.GetButtonDown("Jump"))
+                    _verticalVelocity = jumpSpeed;
+            }
+            else
+            {
+                _verticalVelocity -= gravity * Time.deltaTime;
+            }
+
+            var motion = new Vector3(_moveDirection.x, _verticalVelocity, _moveDirection.z);
+            _controller.Move(motion * Time.deltaTime);
+        }
+
+        private void ApplyGravityOnly()
+        {
+            if (_controller.isGrounded) return;
+            _verticalVelocity -= gravity * Time.deltaTime;
+            _controller.Move(Vector3.up * _verticalVelocity * Time.deltaTime);
+        }
+
+        private void HandleLook()
+        {
+            // deltaTime обязателен: иначе скорость обзора зависит от FPS.
+            _rotationX += -Input.GetAxis("Mouse Y") * lookSpeed;
+            _rotationX = Mathf.Clamp(_rotationX, -lookXLimit, lookXLimit);
+            playerCamera.transform.localRotation = Quaternion.Euler(_rotationX, 0f, 0f);
+
+            var yaw = Input.GetAxis("Mouse X") * lookSpeed;
+            transform.Rotate(Vector3.up, yaw, Space.Self);
+        }
+
+        private static void SetCursorLocked(bool locked)
+        {
+            Cursor.lockState = locked ? CursorLockMode.Locked : CursorLockMode.None;
+            Cursor.visible = !locked;
         }
     }
 }
