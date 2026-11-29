@@ -1,39 +1,37 @@
 using TMPro;
 using UnityEngine;
 
-
-public class CoinScript : MonoBehaviour
+namespace GhostRun
 {
-    [SerializeField] float rotationSpeed = 3f;
-    public TextMeshProUGUI TextCoin;
-    
-    void Start()
+    /// <summary>
+    /// Монета: вращается, при подборе игроком добавляет кэш и обновляет UI.
+    /// </summary>
+    public sealed class CoinScript : MonoBehaviour
     {
-        
-        TextCoin = GameObject.Find("TextCoin").GetComponent<TextMeshProUGUI>();
-    }
+        [SerializeField] private float rotationSpeed = 3f;
+        [SerializeField] private TextMeshProUGUI textCoin;
 
-    private void OnTriggerEnter(Collider other)
-    {
-        if (other.CompareTag("Player"))
+        private void Update()
         {
-            GhostScript ghost = other.GetComponent<GhostScript>();
-            if (ghost != null)
-            {
-                ghost.AddCash();
-                TextCoin.SetText("Coin: {0}", ghost.Cash);
-
-                Destroy(gameObject);
-            }
-            else
-            {
-                Debug.LogWarning("GhostScript component not found on collider.");
-            }
+            transform.Rotate(0f, rotationSpeed * Time.deltaTime, 0f);
         }
-    }
-    void Update()
-    {
-       
-        transform.Rotate(0f, 0f, rotationSpeed * Time.deltaTime);
+
+        private void OnTriggerEnter(Collider other)
+        {
+            if (!other.CompareTag("Player")) return;
+
+            var ghost = other.GetComponentInParent<GhostScript>();
+            if (ghost == null)
+            {
+                Debug.LogWarning("GhostScript not found on collider.", this);
+                return;
+            }
+
+            ghost.AddCash();
+            if (textCoin != null)
+                textCoin.SetText("Coin: {0}", ghost.Cash);
+
+            Destroy(gameObject);
+        }
     }
 }
