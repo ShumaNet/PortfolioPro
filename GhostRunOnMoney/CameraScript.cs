@@ -1,24 +1,27 @@
-
 using UnityEngine;
 
-public class CameraScript : MonoBehaviour
+namespace GhostRun
 {
-    [SerializeField] Transform ghostTransform;
-    void Start()
+    /// <summary>
+    /// Следит за призраком по XZ, сохраняя высоту камеры.
+    /// </summary>
+    public sealed class CameraScript : MonoBehaviour
     {
+        [SerializeField] private Transform ghostTransform;
+        [SerializeField] private float followSharpness = 10f;
 
-        Transform ghostTransform = FindObjectOfType<GhostScript>().transform;
+        private void LateUpdate()
+        {
+            if (ghostTransform == null) return;
 
-    }
+            var target = new Vector3(
+                ghostTransform.position.x,
+                transform.position.y,
+                ghostTransform.position.z);
 
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
-
-    private void LateUpdate()
-    {
-        transform.position = Vector3.Lerp(transform.position, new Vector3(ghostTransform.position.x, transform.position.y, ghostTransform.position.z), 0.1f);
+            // Экспоненциальное сглаживание, независимое от FPS.
+            var t = 1f - Mathf.Exp(-followSharpness * Time.deltaTime);
+            transform.position = Vector3.Lerp(transform.position, target, t);
+        }
     }
 }
