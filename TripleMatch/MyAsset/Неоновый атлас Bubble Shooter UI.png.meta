@@ -1,0 +1,347 @@
+fileFormatVersion: 2
+guid: e407c098af96dfe4bb2d708c001694ee
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 0
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: 12
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "\u041D\u0435\u043E\u043D\u043E\u0432\u044B\u0439 \u0430\u0442\u043B\u0430\u0441
+        Bubble Shooter UI_0"
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 932
+        width: 162
+        height: 317
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94f69875345df2546850a31fd6bf1382
+      internalID: -1983089803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041D\u0435\u043E\u043D\u043E\u0432\u044B\u0439 \u0430\u0442\u043B\u0430\u0441
+        Bubble Shooter UI_1"
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 930
+        width: 134
+        height: 321
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9129ea305ccf15a41a2a1ff2c08ab982
+      internalID: -1004955743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041D\u0435\u043E\u043D\u043E\u0432\u044B\u0439 \u0430\u0442\u043B\u0430\u0441
+        Bubble Shooter UI_2"
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 1035
+        width: 168
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca5730c3f2f596d41b7bc12d91157cb6
+      internalID: 336018839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041D\u0435\u043E\u043D\u043E\u0432\u044B\u0439 \u0430\u0442\u043B\u0430\u0441
+        Bubble Shooter UI_3"
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 971
+        width: 168
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c22bb77b4cbc85f46895b194d066c231
+      internalID: 683704459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041D\u0435\u043E\u043D\u043E\u0432\u044B\u0439 \u0430\u0442\u043B\u0430\u0441
+        Bubble Shooter UI_4"
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 599
+        width: 72
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b82e782fc67e22945a9d7ec2aa83bfec
+      internalID: -521654640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041D\u0435\u043E\u043D\u043E\u0432\u044B\u0439 \u0430\u0442\u043B\u0430\u0441
+        Bubble Shooter UI_5"
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 599
+        width: 72
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 900ce7618fc40c241b2444711def5c19
+      internalID: -1575449495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041D\u0435\u043E\u043D\u043E\u0432\u044B\u0439 \u0430\u0442\u043B\u0430\u0441
+        Bubble Shooter UI_6"
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 603
+        width: 72
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a04a235d42378c54db2d600f577ad010
+      internalID: -715830974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041D\u0435\u043E\u043D\u043E\u0432\u044B\u0439 \u0430\u0442\u043B\u0430\u0441
+        Bubble Shooter UI_7"
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 599
+        width: 84
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c7d176f050908047ad411dba9a1c7ad
+      internalID: -1093381530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041D\u0435\u043E\u043D\u043E\u0432\u044B\u0439 \u0430\u0442\u043B\u0430\u0441
+        Bubble Shooter UI_8"
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 966
+        width: 382
+        height: 285
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dac6e10351e7bed408bdf34fb64aeb01
+      internalID: 598936407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      "\u041D\u0435\u043E\u043D\u043E\u0432\u044B\u0439 \u0430\u0442\u043B\u0430\u0441 Bubble Shooter UI_0": -1983089803
+      "\u041D\u0435\u043E\u043D\u043E\u0432\u044B\u0439 \u0430\u0442\u043B\u0430\u0441 Bubble Shooter UI_1": -1004955743
+      "\u041D\u0435\u043E\u043D\u043E\u0432\u044B\u0439 \u0430\u0442\u043B\u0430\u0441 Bubble Shooter UI_2": 336018839
+      "\u041D\u0435\u043E\u043D\u043E\u0432\u044B\u0439 \u0430\u0442\u043B\u0430\u0441 Bubble Shooter UI_3": 683704459
+      "\u041D\u0435\u043E\u043D\u043E\u0432\u044B\u0439 \u0430\u0442\u043B\u0430\u0441 Bubble Shooter UI_4": -521654640
+      "\u041D\u0435\u043E\u043D\u043E\u0432\u044B\u0439 \u0430\u0442\u043B\u0430\u0441 Bubble Shooter UI_5": -1575449495
+      "\u041D\u0435\u043E\u043D\u043E\u0432\u044B\u0439 \u0430\u0442\u043B\u0430\u0441 Bubble Shooter UI_6": -715830974
+      "\u041D\u0435\u043E\u043D\u043E\u0432\u044B\u0439 \u0430\u0442\u043B\u0430\u0441 Bubble Shooter UI_7": -1093381530
+      "\u041D\u0435\u043E\u043D\u043E\u0432\u044B\u0439 \u0430\u0442\u043B\u0430\u0441 Bubble Shooter UI_8": 598936407
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

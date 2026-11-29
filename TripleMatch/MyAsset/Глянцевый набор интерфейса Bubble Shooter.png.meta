@@ -1,0 +1,1359 @@
+fileFormatVersion: 2
+guid: 7c4721e53027404488d43795530bbc05
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 12
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_0"
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 746
+        width: 415
+        height: 271
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6d5274cd6834f847b4a6e03185b2a3b
+      internalID: 69213539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_1"
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 891
+        width: 102
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab7bdb7a0f697094ca13dc2970678095
+      internalID: -1510392647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_3"
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 641
+        width: 312
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8830a5d7d2588ef4680d9d7dad1fbc92
+      internalID: 516366849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_8"
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 16
+        width: 122
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2de6c2bb60677b74492e2c7d9baef028
+      internalID: 183128497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_9"
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 34
+        width: 231
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf8812916ada4964c97b56a9c5466be1
+      internalID: -2141600039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_10"
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 0
+        width: 144
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1af61921d82bc5e478fb8bad35a459bb
+      internalID: -705372632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_11"
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 892
+        width: 102
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bc575f8d81e3b648a1f9b3f9c53a6df
+      internalID: -376439942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_12"
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 892
+        width: 96
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdcd349a471f4714f937b8ae5ecca389
+      internalID: -1764007695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_13"
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 892
+        width: 100
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f325372513daa040873a7b51dee92ae
+      internalID: -100461112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_14"
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 892
+        width: 105
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13cf74d938d8d87438438f683fbd27df
+      internalID: -1720726574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_15"
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 891
+        width: 105
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 243c04fb859db4940bf74ff8648c0d7b
+      internalID: 1397741540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_16"
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 786
+        width: 105
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2cc76fb4dc9a1e4ba5621215335b856
+      internalID: -845124815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_17"
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 786
+        width: 105
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf7ac91e2be73c2408d56a356092ae9f
+      internalID: 606376339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_18"
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 784
+        width: 98
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0674b1bdd9844614faeb393cc23d98be
+      internalID: -81345582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_19"
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 785
+        width: 98
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a87aee2da057ea40a282de584ecc405
+      internalID: -874383863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_20"
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 787
+        width: 100
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1e30f70a39a25f45a2c28ed08f58b6b
+      internalID: -392537036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_22"
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 787
+        width: 100
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 034223a7295e2b34384dcfd900c49da8
+      internalID: -1385301211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_21"
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 546
+        width: 312
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 850faced5ca41664e892237d544bd296
+      internalID: -1163408274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_23"
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 691
+        width: 343
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5683d8db85ee41b448e6b15d1bf00546
+      internalID: -1448221668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_24"
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 615
+        width: 343
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b3aab75c7bdfdf4fa5df88535a196b2
+      internalID: -780390460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_25"
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 547
+        width: 347
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffed079864e97ce45bc26acc06443104
+      internalID: -806111788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_26"
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 476
+        width: 347
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cb05637c36c02c459fe7b5502ad66cd
+      internalID: 1738173221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_27"
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 404
+        width: 345
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c041eb94e8ab3a14aa56b97d298abc0f
+      internalID: 454084050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_6"
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 98
+        width: 253
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb48da179a3bfbe40b2c98eb6cfb21d6
+      internalID: 1616296155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_28"
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 40
+        width: 253
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebfc64842976457408420edb34abeb2d
+      internalID: -767587433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_7"
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 39
+        width: 100
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 186ee7af976909e4c9626930cfdcb537
+      internalID: 1669342948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_29"
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 79
+        width: 55
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac7f0cfbb64197b4fbef4e23c3ecfbcb
+      internalID: 460091422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_30"
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 78
+        width: 55
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00e0ee046fa70a744aba9088a1f7b022
+      internalID: 1513644808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_31"
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 80
+        width: 60
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 226e9e70225ed9841a549df735c30910
+      internalID: 478769558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_32"
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 81
+        width: 52
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 449e5965450fa0246b0574e75f748c61
+      internalID: -2121864469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_33"
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 82
+        width: 54
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70a5baf648f83564da2ca2733aaad0f7
+      internalID: 674306885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_34"
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 82
+        width: 57
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb690ac9bdfa4e84b8419a3eee04a4a1
+      internalID: -1613775858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_35"
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 80
+        width: 59
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7a991fa27dcd814182057d6cdabc4ea
+      internalID: 871417127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_36"
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 81
+        width: 62
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b83f7859b1d969428d69a248723cdb3
+      internalID: -1414679063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_37"
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 469
+        width: 85
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae91b4eea97a00f489ddf3aa4cb12e5a
+      internalID: 1120969284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_38"
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 467
+        width: 85
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44a7013f7511a974c8ef5b4c1999e5bd
+      internalID: -611921570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_39"
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 469
+        width: 85
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7870d7e1173580a4c925839389350bb9
+      internalID: 1294501694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_40"
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 469
+        width: 85
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eedf7057dc48ed5439b4f5376dd8645a
+      internalID: 31236426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_2"
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 206
+        width: 220
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa5ffff9e46c5264f8f2fa8ce7527064
+      internalID: -674817239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_4"
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 212
+        width: 171
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87d4185bb1e8b9f48876d072262024f1
+      internalID: 664168577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_5"
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 362
+        width: 171
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce812755052421d44a7c40bc09a91d54
+      internalID: 1446716840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_41"
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 366
+        width: 171
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e52e466ff90129a43bc91bc531cefb68
+      internalID: 2035607341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_42"
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 370
+        width: 171
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95284094097bb864c811bd0ecd9fac40
+      internalID: 79499173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_43"
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 369
+        width: 171
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75c188fb0a8ca974d8b30bcd5ec696df
+      internalID: 1676478783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_44"
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 797
+        width: 92
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d48b2697fc199cd488d5f0b80fadd0a5
+      internalID: 2018962526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_45"
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 893
+        width: 92
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04f0e903688b864408449bef7f967e72
+      internalID: -1280746303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_46"
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 894
+        width: 92
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1668ca4fd850b946bd1b9ef332b8d02
+      internalID: 104474577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_47"
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 795
+        width: 92
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 849e6f83c4b249c4bab2b542198d1bc5
+      internalID: 1344838690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_48"
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 794
+        width: 97
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7ab8c537ea7bac48a8cd3ffb1ab7f0b
+      internalID: -1479212226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_49"
+      rect:
+        serializedVersion: 2
+        x: 1399
+        y: 794
+        width: 97
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd309f508d8133644b36ef105b992d8a
+      internalID: -1864639926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_50"
+      rect:
+        serializedVersion: 2
+        x: 1399
+        y: 893
+        width: 97
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58403846d8cb52843980dd46cf096522
+      internalID: 1351463935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_51"
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 895
+        width: 97
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b9a17c3210f51049841b7a7c7789fd8
+      internalID: -1028904482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440
+        \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_52"
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 679
+        width: 69
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 262d723225cba7c47bc6dbe83abd586f
+      internalID: 637043984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_0": 69213539
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_1": -1510392647
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_10": -705372632
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_11": -376439942
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_12": -1764007695
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_13": -100461112
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_14": -1720726574
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_15": 1397741540
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_16": -845124815
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_17": 606376339
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_18": -81345582
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_19": -874383863
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_2": -674817239
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_20": -392537036
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_21": -1163408274
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_22": -1385301211
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_23": -1448221668
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_24": -780390460
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_25": -806111788
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_26": 1738173221
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_27": 454084050
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_28": -767587433
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_29": 460091422
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_3": 516366849
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_30": 1513644808
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_31": 478769558
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_32": -2121864469
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_33": 674306885
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_34": -1613775858
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_35": 871417127
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_36": -1414679063
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_37": 1120969284
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_38": -611921570
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_39": 1294501694
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_4": 664168577
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_40": 31236426
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_41": 2035607341
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_42": 79499173
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_43": 1676478783
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_44": 2018962526
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_45": -1280746303
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_46": 104474577
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_47": 1344838690
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_48": -1479212226
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_49": -1864639926
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_5": 1446716840
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_50": 1351463935
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_51": -1028904482
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_52": 637043984
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_6": 1616296155
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_7": 1669342948
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_8": 183128497
+      "\u0413\u043B\u044F\u043D\u0446\u0435\u0432\u044B\u0439 \u043D\u0430\u0431\u043E\u0440 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 Bubble Shooter_9": -2141600039
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
